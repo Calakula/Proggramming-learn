@@ -1,0 +1,27 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+/* Дизайн-система: токены в формате shadcn/ui (HSL). Тёмная тема — класс .dark на <html>. */
+@layer base {
+  :root {
+    --background: 0 0% 100%; --foreground: 224 30% 12%;
+    --card: 0 0% 100%; --muted: 220 20% 96%; --muted-foreground: 220 10% 42%;
+    --primary: 243 75% 59%; --primary-foreground: 0 0% 100%;
+    --accent: 168 70% 38%; --border: 220 16% 90%; --ring: 243 75% 59%;
+    --success: 142 65% 36%; --warning: 38 92% 50%; --destructive: 0 72% 51%;
+    --radius: 0.75rem;
+  }
+  .dark {
+    --background: 224 28% 8%; --foreground: 220 20% 96%;
+    --card: 224 26% 11%; --muted: 224 20% 16%; --muted-foreground: 220 12% 66%;
+    --primary: 243 85% 70%; --primary-foreground: 224 28% 8%;
+    --accent: 168 60% 48%; --border: 224 16% 22%; --ring: 243 85% 70%;
+  }
+  body { @apply bg-background text-foreground antialiased; font-family: Inter, system-ui, sans-serif; }
+}
+
+/* Подсветка кода (highlight.js), палитра для тёмного фона блока кода */
+.hljs-tag,.hljs-keyword,.hljs-selector-tag,.hljs-literal{color:#c4b5fd}
+.hljs-name,.hljs-title,.hljs-selector-class,.hljs-selector-id,.hljs-built_in{color:#7dd3fc}
+.hljs-attr,.hljs-attribute,.hljs-property{color:#5eead4}
+.hljs-string,.hljs-template-variable{color:#fcd34d}
+.hljs-number,.hljs-symbol{color:#fdba74}
+.hljs-comment{color:#64748b;font-style:italic}
